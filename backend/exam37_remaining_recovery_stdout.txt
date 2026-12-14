@@ -1,0 +1,56 @@
+
+========================================================================
+ RECOVERING: Jasmine Mendoza
+========================================================================
+Submission : 39
+Attempt    : 6
+Status     : SubmissionStatus.Graded
+Pages      : 3
+Page 1: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\38\Mendoza_Jasmine_38_answer_sheet_essay_page_1.jpg
+Page 2: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\38\Mendoza_Jasmine_38_answer_sheet_essay_page_2.jpg
+Page 3: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\38\Mendoza_Jasmine_38_answer_sheet_essay_page_3.jpg
+
+Running OCR / Ollama / grading...
+OCR pipeline finished.
+
+RESULT
+Status     : SubmissionStatus.Graded
+Final score: 40.20
+Answer rows: 6
+Question 4356 | OCR chars=157 | AI score=1.13
+Question 4357 | OCR chars=210 | AI score=1.18
+Question 4358 | OCR chars=218 | AI score=10.00
+Question 4359 | OCR chars=180 | AI score=8.67
+Question 4360 | OCR chars=248 | AI score=9.94
+Question 4361 | OCR chars=258 | AI score=9.28
+[SUCCESS] Jasmine Mendoza recovered.
+
+========================================================================
+ RECOVERING: Maria Ella Santo
+========================================================================
+Submission : 31
+Attempt    : 6
+Status     : SubmissionStatus.Graded
+Pages      : 3
+Page 1: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\34\Santo_Maria_Ella_34_answer_sheet_essay_page_1.jpg
+Page 2: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\34\Santo_Maria_Ella_34_answer_sheet_essay_page_2.jpg
+Page 3: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\34\Santo_Maria_Ella_34_answer_sheet_essay_page_3.jpg
+
+Running OCR / Ollama / grading...
+OCR pipeline finished.
+
+RESULT
+Status     : SubmissionStatus.Graded
+Final score: 34.77
+Answer rows: 6
+Question 4356 | OCR chars=304 | AI score=9.82
+Question 4357 | OCR chars=76 | AI score=0.93
+Question 4358 | OCR chars=214 | AI score=9.14
+Question 4359 | OCR chars=48 | AI score=0.94
+Question 4360 | OCR chars=229 | AI score=5.19
+Question 4361 | OCR chars=272 | AI score=8.75
+[SUCCESS] Maria Ella Santo recovered.
+
+========================================================================
+ ALL REMAINING EXAM 37 STUDENTS RECOVERED
+========================================================================

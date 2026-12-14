@@ -1,0 +1,33 @@
+========================================================================
+ KATHRYN RECOVERY FROM EXISTING 3 SAVED PAGES
+========================================================================
+Submission : 40
+Attempt    : 8
+Status     : SubmissionStatus.Released
+Pages      : 3
+Page 1: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\27\Bernardo_Kathryn_27_answer_sheet_essay_page_1.jpg
+Page 2: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\27\Bernardo_Kathryn_27_answer_sheet_essay_page_2.jpg
+Page 3: D:\SOURCE CODE\crushie\ESSCAN_797_full\backend\uploads\student_submissions\37\27\Bernardo_Kathryn_27_answer_sheet_essay_page_3.jpg
+MCQ questions  : 0
+Essay questions: 6
+
+Running OCR / Ollama / grading...
+OCR pipeline finished.
+Persisting 6 per-question results...
+
+========================================================================
+ RECOVERY RESULT
+========================================================================
+Status     : SubmissionStatus.Released
+Final score: 51.08
+Answer rows: 6
+Question 4356 | OCR chars=313 | AI score=9.88
+Question 4357 | OCR chars=268 | AI score=9.16
+Question 4358 | OCR chars=220 | AI score=10.00
+Question 4359 | OCR chars=180 | AI score=8.67
+Question 4360 | OCR chars=248 | AI score=4.09
+Question 4361 | OCR chars=258 | AI score=9.28
+
+Combined OCR chars: 1495
+
+[SUCCESS] Kathryn recovery complete.
